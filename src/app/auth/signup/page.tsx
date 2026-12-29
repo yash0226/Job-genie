@@ -70,7 +70,7 @@ export default function SignUp() {
   }
 
   return (
-    <div className="relative min-h-screen overflow-x-hidden">
+    <div className="relative min-h-screen overflow-x-hidden bg-[#0a0a0a] text-gray-100">
       <AnimatedBackground />
       <div className="flex min-h-screen relative z-10">
         {/* Left Panel - Features (dark, transparent to show background) */}

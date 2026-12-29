@@ -28,7 +28,7 @@ export default function LoginPage() {
   };
 
   return (
-    <main className="min-h-screen flex items-center justify-center px-6 py-16 text-gray-100">
+    <main className="min-h-screen flex items-center justify-center px-6 py-16 bg-[#0a0a0a] text-gray-100">
       <div className="w-full max-w-md rounded-xl border border-white/10 bg-white/5 p-6">
         <h1 className="text-2xl font-semibold text-white">Login</h1>
         <p className="mt-2 text-sm text-gray-300">
